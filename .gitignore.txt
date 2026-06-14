@@ -1,0 +1,6 @@
+.env
+uploads/
+bin/
+*.exe
+.vscode/
+.idea/
